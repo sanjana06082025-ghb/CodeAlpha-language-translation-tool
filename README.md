@@ -1,5 +1,5 @@
 
-# 🌍 Language Translation Tool
+# 🌍 CodeAlpha-Language Translation Tool
 
 ## About the Project
 The Language Translation Tool is a Python-based web application that allows users to translate text between multiple languages easily.
